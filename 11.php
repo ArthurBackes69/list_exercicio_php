@@ -8,8 +8,6 @@ function formatarTexto($texto) {
         "quantidadeCaracteres" => mb_strlen($texto)
     ];
 }
-
-// Exemplo de uso
 $texto = "a empresa deseja padronizar automaticamente seus relatórios";
 
 $resultado = formatarTexto($texto);

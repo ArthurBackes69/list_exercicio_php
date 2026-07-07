@@ -35,7 +35,7 @@ function calcularMedia($notas) {
     ];
 }
 
-// Exemplo de uso
+
 $notas = [6, 8, 7, 5, 9];
 
 $resultado = calcularMedia($notas);
